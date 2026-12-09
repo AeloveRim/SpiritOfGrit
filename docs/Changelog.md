@@ -5,6 +5,41 @@ nav_order: 8
 ---
 
 # Changelog
+## Spirit of Grit V2.22
+- Replaced some Enhancer ENB files with stock ENB files to make it work again
+- Removed Planck VR Stability Patch
+- Updated Planck to v0.8.2
+- Tweaked fall damage. It is mostly lower than before.
+- Updated CSX to v3.20.1 in the CS profile
+- Updated Engine Fixes to v7.13 in the CS profile
+- Updated VR Address library to v0.301 in the CS profile
+- Added Warden of the Coast
+- Added Warden of the coast fixes
+- Added Warden of the coast tweaks
+- Added Crafting Categories for Skyui VR
+- Added a VR-compatible version of Dialogue Ducker
+- Added Dual Wield Block VR - State Fix and Perk Toggle
+- Added Skyrim Performance Solution to optional mods
+- Added Faster Objects to optional mods
+- Added Creature Motion to optional mods
+- Added Skyrim Souls VR to optionals
+- Removed Smart Talk
+- Removed VR FPS Stabilizer - Occlusion FPS Boost from optionals
+- Rephrased Regalia and Attunement Enchanting perks to make their effects more clear
+- Block Mastery 1 now also grants the Toggle Weapon Block power
+- Removed Section 40 - Block and Parry Settings since the ability to block with weapons is now given by Block Mastery instead
+- Reworked the first level of Whirlwind Shield
+- Whirlwind Shield now requires Deflect Arrows
+- Quick Reflexes now also grants the Defensive Reflexes power which slows time at will but costs stamina and reduces your offense
+- Removed the ability to slow projectiles through the pseudo-physical weapon parry mod
+- Reduced the Stamina on Parry effect of the Warrior stone
+- All damaging non-anti-undead restoration spells now cost 25% more magicka
+- Nature's balance restoration spell now sets both the caster's Health percentage and a living target's to the average of the two
+- New destruction spells : Cauterize and Purifying flames
+- Added some restrictions to teleport spells
+- Sera the trainer can now sell items (at a large discount) after you've trained with her
+- You can now assign potion lists through the gesture assignment power
+
 ## Spirit of Grit V2.11
 - Removed the Enhancer ENB for now
 - Added Inventory Selfie VR Redux
