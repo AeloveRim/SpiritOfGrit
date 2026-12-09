@@ -152,7 +152,6 @@ Before starting, you can make choices in the Optional sections of the list, colo
 - Vanilla Start : New games will start with the vanilla skyrim intro instead of throwing you straight into the Realm of Lorkhan
 - Quickloot VR : Adds a looting menu similar to the one present in FO4
 - Dragonborn speaks naturally : Grants the ability to use voice commands to do things such as equip spells and items, shout, or select dialogue options. Requires Windows speech recognition.
-- Occlusion FPS Boost : Should give you an FPS boost when outside, at the cost of some flickering. With some computers it's just very rare flickering in a few specific places, but for some it's a lot more.
 -  Strafing Nerf : Reduces your speed when going backwards or strafing to the side, making it a bit harder to avoid attacks and run circles around your enemies
 -  Subtitles VR : Allows you to have multiple subtitles displayed at once. Can get a bit janky, but useful when you have a lot of followers.
 - VR Climbing : Will allow you to climb walls, mountains and other obstacles. By default, you must have at least 70 stamina available to climb. Be careful, getting into places you're not supposed to can break some quests !
@@ -161,12 +160,9 @@ Before starting, you can make choices in the Optional sections of the list, colo
 - Physical Collision VR : Stops your hands and your weapons from phasing through walls and other physical objects.
 - Immersive Weapon Penetration VR : Adds stabbing physics allowing blades to penetrate enemy bodies and stick inside.
 - Interactive Activators VR : Allows you to physically handle activators such as levers, switches, puzzle pillars and many more rather than just pressing a button. Some people report having trouble getting it to work properly though.
-
-
-### Block and parry settings
-Pick only one of the options given.
-- Vanilla blocking will let you block by placing your weapon and/or shield at a certain angle. This can also be annoying if you block without meaning to, since it will slow you down and stop your stamina regeneration.
-- Pseudo-physical parrying will parry by intercepting the enemy's weapon, and block with shields by pressing the trigger (and having the shield not too far from the enemy's weapon).
+- Skyrim Souls VR : Unpauses the Inventory and Magic menus. Make sure you're used to gestures and the spellwheel as you won't be able to leisurely browse your inventory mid-combat anymore.
+- Skyrim Performance Solution / Faster Objects : These mods improve performance. I have not really seen a downside so far, but they'll stay in optionals until I've played with them more.
+- Creature Motion : Allows some creatures to climb on walls and others to fly.
 
 ### Body presets
 Pick only one of the options given.
